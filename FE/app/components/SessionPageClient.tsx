@@ -113,7 +113,7 @@ export function SessionPageClient({ data, token }: SessionPageClientProps) {
           maxHeight: '100dvh',
           margin: '0 auto',
           backgroundColor: '#020318',
-          backgroundImage: "url('/images/bgdatatidakada.png')", 
+          backgroundImage: "url('/images/bgdatatidakada.png')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
@@ -129,17 +129,17 @@ export function SessionPageClient({ data, token }: SessionPageClientProps) {
       >
         {/* --- TEKS DI ATAS FRAME --- */}
         <div style={{ textAlign: 'center', marginBottom: '28px', zIndex: 10, flexShrink: 0, paddingTop: '10px' }}>
-          <h3 style={{ 
-            fontSize: 'clamp(14px, 2dvh, 18px)', 
-            fontWeight: 300, 
+          <h3 style={{
+            fontSize: 'clamp(14px, 2dvh, 18px)',
+            fontWeight: 300,
             letterSpacing: '1px',
             margin: 0,
-            color: 'rgba(255,255,255,0.8)' 
+            color: 'rgba(255,255,255,0.8)'
           }}>
-            ROAD TO
+            BE
           </h3>
-          <h1 className="font-display" style={{ 
-            fontSize: 'clamp(32px, 5dvh, 48px)', 
+          <h1 className="font-display" style={{
+            fontSize: 'clamp(32px, 5dvh, 48px)',
             fontWeight: 800,
             margin: '-5px 0 0 0',
             textTransform: 'uppercase',
@@ -152,11 +152,11 @@ export function SessionPageClient({ data, token }: SessionPageClientProps) {
         </div>
 
         {/* --- FRAME (Simple Border, 9:16 Ratio) --- */}
-        <div 
+        <div
           style={{
             width: '100%',
             maxWidth: 'calc(min(420px, (100dvh - 290px) * 9 / 16))', // Menyesuaikan jarak baru
-            aspectRatio: '9 / 16', 
+            aspectRatio: '9 / 16',
             borderRadius: 'clamp(16px, 2.5dvh, 32px)',
             border: '1px solid rgba(150, 180, 255, 0.3)', // Garis lebih tipis & transparan
             boxShadow: '0 0 6px rgba(120, 150, 255, 0.15), inset 0 0 4px rgba(120, 150, 255, 0.1)', // Sangat redup, hanya hint cahaya
@@ -164,7 +164,7 @@ export function SessionPageClient({ data, token }: SessionPageClientProps) {
             display: 'flex',
             flexDirection: 'column',
             position: 'relative',
-            flexShrink: 1, 
+            flexShrink: 1,
           }}
         >
           {/* Gambar dari API (Portrait) yang sudah mengandung teks & status */}
