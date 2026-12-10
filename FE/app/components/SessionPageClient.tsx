@@ -129,15 +129,17 @@ export function SessionPageClient({ data, token }: SessionPageClientProps) {
       >
         {/* --- TEKS DI ATAS FRAME --- */}
         <div style={{ textAlign: 'center', marginBottom: '28px', zIndex: 10, flexShrink: 0, paddingTop: '10px' }}>
-          <h3 style={{
-            fontSize: 'clamp(14px, 2dvh, 18px)',
-            fontWeight: 300,
-            letterSpacing: '1px',
-            margin: 0,
-            color: 'rgba(255,255,255,0.8)'
+          <h1 className="font-display" style={{
+            fontSize: 'clamp(32px, 5dvh, 48px)',
+            fontWeight: 800,
+            margin: '-5px 0 0 0',
+            textTransform: 'uppercase',
+            lineHeight: 1.1,
+            letterSpacing: '2px', // Jarak antar huruf diperbaiki
+            textShadow: '0 0 10px rgba(255, 255, 255, 0.3)', // Cahaya sangat lembut agar tidak "terbakar" di iPhone
           }}>
             BE
-          </h3>
+          </h1>
           <h1 className="font-display" style={{
             fontSize: 'clamp(32px, 5dvh, 48px)',
             fontWeight: 800,
